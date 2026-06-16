@@ -1,9 +1,3 @@
-<!-- fix some stuff , the text is sqused make it perfect and normal , Browse by Category make it all 0 i will add mysql for this in future, same as for Recent Listings remove them i will add mysql for this in future make the footer a littil simple and add devolept by Farhan Islam Rafid -->
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,6 +28,7 @@
     color: var(--white);
     font-family: 'Space Grotesk', sans-serif;
     overflow-x: hidden;
+    line-height: 1.6;
   }
 
   /* ── SCROLLBAR ── */
@@ -283,7 +278,7 @@
   .footer-col ul { list-style:none; display:flex; flex-direction:column; gap:10px; }
   .footer-col ul li a { color:var(--sky); font-size:0.85rem; text-decoration:none; transition:color 0.2s; }
   .footer-col ul li a:hover { color:var(--cyan); }
-  .footer-bottom { border-top:1px solid var(--glassborder); padding-top:30px; display:flex; align-items:center; justify-content:space-between; }
+  .footer-bottom { border-top:1px solid var(--glassborder); padding-top:30px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
   .footer-bottom p { color:rgba(175,221,229,0.5); font-size:0.78rem; }
   .social-icons { display:flex; gap:14px; }
   .social-icons a { width:36px; height:36px; border:1px solid var(--glassborder); border-radius:2px; display:flex; align-items:center; justify-content:center; color:var(--sky); text-decoration:none; transition:all 0.2s; }
@@ -448,37 +443,37 @@
     <div class="cat-card featured reveal reveal-delay-1">
       <span class="cat-icon">📚</span>
       <div class="cat-title">Textbooks & Notes</div>
-      <div class="cat-count">482 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
     <div class="cat-card reveal reveal-delay-2">
       <span class="cat-icon">💻</span>
       <div class="cat-title">Electronics & Gadgets</div>
-      <div class="cat-count">314 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
     <div class="cat-card reveal reveal-delay-3">
       <span class="cat-icon">🛋️</span>
       <div class="cat-title">Hostel & Furniture</div>
-      <div class="cat-count">196 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
     <div class="cat-card reveal reveal-delay-1">
       <span class="cat-icon">👕</span>
       <div class="cat-title">Clothing & Accessories</div>
-      <div class="cat-count">271 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
     <div class="cat-card reveal reveal-delay-2">
       <span class="cat-icon">🚲</span>
       <div class="cat-title">Bicycles & Transport</div>
-      <div class="cat-count">88 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
     <div class="cat-card reveal reveal-delay-3">
       <span class="cat-icon">🎁</span>
       <div class="cat-title">Free Donations</div>
-      <div class="cat-count">320 listings</div>
+      <div class="cat-count">0 listings</div>
       <div class="cat-arrow">→</div>
     </div>
   </div>
@@ -489,86 +484,9 @@
   <p class="section-eyebrow reveal">Campus Picks</p>
   <h2 class="section-title reveal reveal-delay-1">Recent Listings</h2>
 
-  <div class="listings-grid">
-
-    <div class="listing-card reveal reveal-delay-1">
-      <div class="listing-thumb">📗</div>
-      <div class="listing-body">
-        <div class="listing-tag">Textbook <span class="badge-hot">Popular</span></div>
-        <div class="listing-name">Engineering Mathematics Vol. III</div>
-        <div class="listing-meta">3rd Year · Good Condition · DU Campus</div>
-        <div class="listing-footer">
-          <div class="listing-price">৳ 320</div>
-          <button class="listing-btn">View</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="listing-card reveal reveal-delay-2">
-      <div class="listing-thumb">💻</div>
-      <div class="listing-body">
-        <div class="listing-tag">Electronics</div>
-        <div class="listing-name">HP Laptop i5 8th Gen</div>
-        <div class="listing-meta">2 yrs old · Minor scratches · BUET</div>
-        <div class="listing-footer">
-          <div class="listing-price">৳ 22,000</div>
-          <button class="listing-btn">View</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="listing-card reveal reveal-delay-3">
-      <div class="listing-thumb">🎸</div>
-      <div class="listing-body">
-        <div class="listing-tag">Instrument <span class="badge-free">Free</span></div>
-        <div class="listing-name">Acoustic Guitar (Yamaha F310)</div>
-        <div class="listing-meta">Exchange welcome · NSU Campus</div>
-        <div class="listing-footer">
-          <div class="listing-price exchange">Exchange / Free</div>
-          <button class="listing-btn">View</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="listing-card reveal reveal-delay-1">
-      <div class="listing-thumb">🛏️</div>
-      <div class="listing-body">
-        <div class="listing-tag">Hostel Essentials</div>
-        <div class="listing-name">Study Table + Chair Set</div>
-        <div class="listing-meta">Moving out sale · IUT Campus</div>
-        <div class="listing-footer">
-          <div class="listing-price">৳ 1,800</div>
-          <button class="listing-btn">View</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="listing-card reveal reveal-delay-2">
-      <div class="listing-thumb">📷</div>
-      <div class="listing-body">
-        <div class="listing-tag">Electronics <span class="badge-hot">Hot</span></div>
-        <div class="listing-name">Canon EOS M50 Camera</div>
-        <div class="listing-meta">Barely used · with lenses · BRAC Univ.</div>
-        <div class="listing-footer">
-          <div class="listing-price">৳ 35,000</div>
-          <button class="listing-btn">View</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="listing-card reveal reveal-delay-3">
-      <div class="listing-thumb">🚲</div>
-      <div class="listing-body">
-        <div class="listing-tag">Transport <span class="badge-free">Donate</span></div>
-        <div class="listing-name">Mountain Bicycle</div>
-        <div class="listing-meta">Free for a student in need · JU Campus</div>
-        <div class="listing-footer">
-          <div class="listing-price free">FREE</div>
-          <button class="listing-btn">Claim</button>
-        </div>
-      </div>
-    </div>
-
+  <div style="text-align:center; padding:80px 20px; color:var(--sky);">
+    <p style="font-size:1.1rem;">Listings will appear here once connected to the database.</p>
+    <p style="margin-top:12px; font-size:0.9rem;">MySQL integration coming soon.</p>
   </div>
 
   <div style="text-align:center; margin-top:48px;" class="reveal">
@@ -637,15 +555,12 @@
           <li><a href="#">Browse Listings</a></li>
           <li><a href="#">Post an Item</a></li>
           <li><a href="#">Free Donations</a></li>
-          <li><a href="#">Exchange Deals</a></li>
-          <li><a href="#">Wanted Board</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>Support</h5>
         <ul>
           <li><a href="#">Safety Tips</a></li>
-          <li><a href="#">Report a User</a></li>
           <li><a href="#">FAQ</a></li>
           <li><a href="#">Contact Us</a></li>
         </ul>
@@ -656,12 +571,12 @@
           <li><a href="#">About CollegeMart</a></li>
           <li><a href="#">Privacy Policy</a></li>
           <li><a href="#">Terms of Use</a></li>
-          <li><a href="#">Partner University</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <p>© 2025 CollegeMart. Built for students, by students.</p>
+      <p>Developed by <strong>Farhan Islam Rafid</strong></p>
       <p style="color:rgba(175,221,229,0.4); font-size:0.75rem;">A New Generation of Campus Commerce</p>
     </div>
   </div>
